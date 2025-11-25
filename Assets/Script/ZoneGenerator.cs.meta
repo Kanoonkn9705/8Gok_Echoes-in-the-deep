@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: fb37c7f2faa38034d94d2a94e4c75592
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - floorPrefab: {fileID: 73754384297454048, guid: 06fba00e4f3d94a42a2ef6f898f65e88, type: 3}
+  - wallPrefab: {fileID: 6407267808919767120, guid: 40ef2d7bc43a98f43b5785a4c309f5be, type: 3}
+  - potionPrefab: {fileID: 2636153315369945764, guid: e9fb47ec57d6d774096a8f7cd0e99365, type: 3}
+  - enemyPrefab: {fileID: 2039924387661078861, guid: 407c8db04e938f846bc8210304bbd946, type: 3}
+  - exitPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

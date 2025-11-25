@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2806813921128103143
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5489091101916452120}
+  - component: {fileID: 7873568692443480393}
+  m_Layer: 0
+  m_Name: ZoneGenerator
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5489091101916452120
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2806813921128103143}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.93162, y: 18.64223, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7873568692443480393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2806813921128103143}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb37c7f2faa38034d94d2a94e4c75592, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZoneGenerator
+  width: 9
+  height: 9
+  floorPrefab: {fileID: 73754384297454048, guid: 06fba00e4f3d94a42a2ef6f898f65e88, type: 3}
+  wallPrefab: {fileID: 6407267808919767120, guid: 40ef2d7bc43a98f43b5785a4c309f5be, type: 3}
+  potionPrefab: {fileID: 2636153315369945764, guid: e9fb47ec57d6d774096a8f7cd0e99365, type: 3}
+  enemyPrefab: {fileID: 2039924387661078861, guid: 407c8db04e938f846bc8210304bbd946, type: 3}
+  exitPrefab: {fileID: 6368557638115749594, guid: 0ae75f437f830f7438f489841d33555f, type: 3}
+  innerWallChance: 0.2
+  addExitsOnAllSides: 1
